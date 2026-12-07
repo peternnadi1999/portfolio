@@ -16,7 +16,7 @@ export default function Hero() {
           {/* Main Headline */}
           <div className="animate-slide-in-left" style={{ animationDelay: '0.2s' }}>
             <h1 className="text-5xl sm:text-6xl md:text-8xl font-bold text-foreground/95 leading-tight">
-              Creative<br />Developer
+              Software<br />Developer
             </h1>
           </div>
 
@@ -27,7 +27,7 @@ export default function Hero() {
           >
             Hi, I am <span className="font-bold text-foreground">Nnadi Peter E</span>, a frontend engineer, with{' '}
             <span className="font-bold text-foreground">3+</span> years of experience, an eye for design,
-            and creative development.
+            and full product development.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ export default function Hero() {
               <div className="relative w-full h-full rounded-lg overflow-hidden bg-background">
                 <img
                   src="/peter.png"
-                  alt="Nnadi Peter E - Frontend Developer"
+                  alt="Nnadi Peter E - Software Developer"
                   className="w-full h-full object-cover"
                 />
               </div>

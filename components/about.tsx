@@ -11,7 +11,7 @@ export default function About() {
             </h2>
             <div className="space-y-3 text-foreground/80 leading-relaxed">
               <p>
-                I'm a software developer with 3+ years of experience building beautiful, performant web experiences. I specialize in React and Next.js and work with Node.js and PostgreSQL on the backend, with attention to detail.
+                I'm a software developer with 4+ years of experience building beautiful, performant web experiences. I specialize in React and Next.js and work with Node.js and PostgreSQL on the backend, with attention to detail.
               </p>
               <p>
                 I'm passionate about modern web technologies and always eager to learn and grow in software development.

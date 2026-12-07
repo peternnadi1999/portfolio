@@ -25,8 +25,8 @@ export default function Hero() {
             className="text-base sm:text-lg text-foreground/80 max-w-xl leading-relaxed animate-fade-in-up"
             style={{ animationDelay: '0.4s' }}
           >
-            Hi, I am <span className="font-bold text-foreground">Nnadi Peter E</span>, a frontend engineer, with{' '}
-            <span className="font-bold text-foreground">3+</span> years of experience, an eye for design,
+            Hi, I am <span className="font-bold text-foreground">Nnadi Peter E</span>, a software developer, with{' '}
+            <span className="font-bold text-foreground">4+</span> years of experience, an eye for design,
             and full product development.
           </p>
         </div>
@@ -62,7 +62,7 @@ export default function Hero() {
 
               {/* Handwritten Tag */}
               <div className="py-3 text-center font-modern text-gray-700 text-xl italic">
-                The Frontend Expert
+                The Software Developer
               </div>
             </div>
 

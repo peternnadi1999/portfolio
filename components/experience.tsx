@@ -4,7 +4,7 @@ export default function Experience() {
   const workExperience = [
     {
       id: 1,
-      title: 'Frontend Developer | Grandilo Technology',
+      title: 'Software Developer | Grandilo Technology',
       period: 'August 2020 - September 2022',
       description:
         'Developed and maintained 4+ web applications using Vue.js, TailwindCSS, and Firebase. Optimized frontend performance, reducing page load time by 30% for improved user experience. Integrated backend APIs to fetch and display dynamic data, ensuring seamless user interactions. Collaborated with UX/UI designers to translate wireframes into fully responsive web interfaces. Implemented Git workflows for efficient team collaboration and version control.',
@@ -32,10 +32,17 @@ export default function Experience() {
     },
     {
       id: 5,
-      title: 'Frontend Developer | VetKonect',
+      title: 'Software Developer | VetKonect',
       period: '2025 - 2026',
       description:
         'Building and maintaining responsive web applications using Next.js, TailwindCSS, and modern React patterns. Implemented authentication flows, dashboard interfaces, and API integrations for real-time veterinary and logistics data. Optimized performance and improved UI/UX consistency across devices. Collaborated with backend developers and product designers to deliver scalable features and maintain clean code architecture.',
+    },
+    {
+      id: 6,
+      title: 'Software Developer | GokaFood',
+      period: 'May 2026 - July 2026',
+      description:
+        'Built responsive interfaces for restaurant discovery and online ordering on a food delivery platform using Next.js. Implemented email and Google sign-in. Collaborated with the product team to ship new features and improve the user experience.',
     },
   ];
 

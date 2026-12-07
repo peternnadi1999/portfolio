@@ -16,7 +16,7 @@ const allura = Allura({
 
 export const metadata: Metadata = {
   title: 'Nnadi Peter E - Software Developer',
-  description: 'Software developer with 3+ years of experience in React, Next.js, TypeScript, Node.js, and PostgreSQL',
+  description: 'Software developer with 4+ years of experience in React, Next.js, TypeScript, Node.js, and PostgreSQL',
   icons: {
     icon: [
       {
